@@ -1,401 +1,6 @@
 [
  {
   "course_id": "AIG20250000501596",
-  "round": "3",
-  "program": "C0104",
-  "title": "심화_생성형AI를 통한 데이터분석 RPA 자동화 서비스 플랫폼 개발과정",
-  "org_name": "두드림컴퓨터아카데미",
-  "inst_id": "500033915491",
-  "ncs_cd": "20010202",
-  "region": "경기 용인시 기흥구",
-  "address": "경기 용인시 기흥구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-01-29",
-  "hours": null,
-  "cost": 5097490,
-  "real_cost": 5097490,
-  "capacity": 20,
-  "registered": 0,
-  "empl_rate3": 60.0,
-  "empl_rate6": 80.0,
-  "empl_source": "이전 1개 회차 평균(수료 8명)",
-  "satisfaction": 90.5,
-  "grade": "",
-  "tags": [
-   "data",
-   "ai"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000501596&tracseTme=3&crseTracseSe=C0061&trainstCstmrId=500033915491",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20250000501352",
-  "round": "12",
-  "program": "C0104",
-  "title": "인공지능(AI),빅데이터 활용 웹솔루션 개발자 양성(Python, Java)",
-  "org_name": "휴먼AI교육센터_내일배움카드교육",
-  "inst_id": "500034772319",
-  "ncs_cd": "20010202",
-  "region": "경기 수원시 팔달구",
-  "address": "경기 수원시 팔달구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-03-29",
-  "hours": null,
-  "cost": 9265160,
-  "real_cost": 9265160,
-  "capacity": 25,
-  "registered": 0,
-  "empl_rate3": 21.7,
-  "empl_rate6": 58.3,
-  "empl_source": "이전 2개 회차 평균(수료 29명)",
-  "satisfaction": 87.0,
-  "grade": "",
-  "tags": [
-   "data",
-   "ai",
-   "web"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000501352&tracseTme=12&crseTracseSe=C0061&trainstCstmrId=500034772319",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-10-13T02:23:45+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20240000498342",
-  "round": "17",
-  "program": "C0104",
-  "title": "재직자_INNER CIRCLE : Business Analyst(데이터 분석) Course",
-  "org_name": "패스트캠퍼스강남학원",
-  "inst_id": "500033945638",
-  "ncs_cd": "20010105",
-  "region": "서울 강남구",
-  "address": "서울 강남구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-03-22",
-  "hours": null,
-  "cost": 3702600,
-  "real_cost": 3702600,
-  "capacity": 70,
-  "registered": 18,
-  "empl_rate3": 54.5,
-  "empl_rate6": 50.0,
-  "empl_source": "이전 3개 회차 평균(수료 100명)",
-  "satisfaction": 77.9,
-  "grade": "",
-  "tags": [
-   "data"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20240000498342&tracseTme=17&crseTracseSe=C0061&trainstCstmrId=500033945638",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-10-13T02:23:45+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20240000498225",
-  "round": "17",
-  "program": "C0104",
-  "title": "심화_인공지능(AI) 서비스 기반 웹 개발자 심화 프로젝트",
-  "org_name": "휴먼AI교육센터_내일배움카드교육",
-  "inst_id": "500034772319",
-  "ncs_cd": "20010202",
-  "region": "경기 수원시 팔달구",
-  "address": "경기 수원시 팔달구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-01-09",
-  "hours": null,
-  "cost": 4966040,
-  "real_cost": 4966040,
-  "capacity": 35,
-  "registered": 0,
-  "empl_rate3": 47.3,
-  "empl_rate6": 70.4,
-  "empl_source": "이전 8개 회차 평균(수료 162명)",
-  "satisfaction": 87.7,
-  "grade": "",
-  "tags": [
-   "ai",
-   "web"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20240000498225&tracseTme=17&crseTracseSe=C0061&trainstCstmrId=500034772319",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-10-13T02:23:45+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20250000501475",
-  "round": "7",
-  "program": "C0104",
-  "title": "AI활용 JAVA 풀스택 개발자(클라우드 네이티브 구축)",
-  "org_name": "휴먼AI교육센터_국비지원교육",
-  "inst_id": "500034264417",
-  "ncs_cd": "20010202",
-  "region": "서울 영등포구",
-  "address": "서울 영등포구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-03-26",
-  "hours": null,
-  "cost": 9018350,
-  "real_cost": 9018350,
-  "capacity": 24,
-  "registered": 0,
-  "empl_rate3": 11.1,
-  "empl_rate6": 22.2,
-  "empl_source": "이전 1개 회차 평균(수료 10명)",
-  "satisfaction": 100.0,
-  "grade": "",
-  "tags": [
-   "ai",
-   "web",
-   "cloud"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000501475&tracseTme=7&crseTracseSe=C0061&trainstCstmrId=500034264417",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-10-16T23:13:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20250000501516",
-  "round": "7",
-  "program": "C0104",
-  "title": "생성형AI 모델 개발 및 빅데이터분석 전문가(LLM & LMM 활용)",
-  "org_name": "휴먼AI교육센터_국비지원교육",
-  "inst_id": "500034264417",
-  "ncs_cd": "20010105",
-  "region": "서울 영등포구",
-  "address": "서울 영등포구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-03-26",
-  "hours": null,
-  "cost": 9018350,
-  "real_cost": 9018350,
-  "capacity": 25,
-  "registered": 0,
-  "empl_rate3": 36.4,
-  "empl_rate6": null,
-  "empl_source": "이전 1개 회차 평균(수료 12명)",
-  "satisfaction": 90.5,
-  "grade": "",
-  "tags": [
-   "data",
-   "ai"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000501516&tracseTme=7&crseTracseSe=C0061&trainstCstmrId=500034264417",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-10-16T23:13:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20240000459368",
-  "round": "17",
-  "program": "C0104",
-  "title": "재직자_INNER CIRCLE : 기획/디자인 Course",
-  "org_name": "패스트캠퍼스강남학원",
-  "inst_id": "500033945638",
-  "ncs_cd": "20010104",
-  "region": "서울 강남구",
-  "address": "서울 강남구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-03-27",
-  "hours": null,
-  "cost": 4646400,
-  "real_cost": 4646400,
-  "capacity": 40,
-  "registered": 18,
-  "empl_rate3": 0.0,
-  "empl_rate6": null,
-  "empl_source": "이전 1개 회차 평균(수료 15명)",
-  "satisfaction": 69.6,
-  "grade": "",
-  "tags": [
-   "design",
-   "pm"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20240000459368&tracseTme=17&crseTracseSe=C0061&trainstCstmrId=500033945638",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-10-22T23:51:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20250000501640",
-  "round": "15",
-  "program": "C0104",
-  "title": "AI 심화 캠프",
-  "org_name": "패스트캠퍼스강남학원",
-  "inst_id": "500033945638",
-  "ncs_cd": "20010705",
-  "region": "서울 강남구",
-  "address": "서울 강남구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-04-03",
-  "hours": null,
-  "cost": 5082880,
-  "real_cost": 5082880,
-  "capacity": 22,
-  "registered": 22,
-  "empl_rate3": 33.1,
-  "empl_rate6": 70.3,
-  "empl_source": "이전 6개 회차 평균(수료 67명)",
-  "satisfaction": 79.4,
-  "grade": "",
-  "tags": [
-   "ai"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000501640&tracseTme=15&crseTracseSe=C0061&trainstCstmrId=500033945638",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-11-04T01:00:47+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20240000498248",
-  "round": "21",
-  "program": "C0104",
-  "title": "심화_심층 데이터 분석을 통한 서비스 솔루션 개발자 과정",
-  "org_name": "휴먼AI교육센터_국비지원교육",
-  "inst_id": "500034264417",
-  "ncs_cd": "20010105",
-  "region": "서울 영등포구",
-  "address": "서울 영등포구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-01-10",
-  "hours": null,
-  "cost": 5097490,
-  "real_cost": 5097490,
-  "capacity": 30,
-  "registered": 0,
-  "empl_rate3": 49.5,
-  "empl_rate6": 73.1,
-  "empl_source": "이전 11개 회차 평균(수료 151명)",
-  "satisfaction": 87.4,
-  "grade": "",
-  "tags": [
-   "data"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20240000498248&tracseTme=21&crseTracseSe=C0061&trainstCstmrId=500034264417",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-11-07T00:35:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20250000539913",
-  "round": "57",
-  "program": "C0105",
-  "title": "생성형AI 활용, 일주일만에 마케팅 전문가 되기",
-  "org_name": "유비온원격평생교육원",
-  "inst_id": "500020053385",
-  "ncs_cd": "20010103",
-  "region": "원격",
-  "address": "서울 구로구",
-  "mode": "원격",
-  "start_date": "2026-11-28",
-  "end_date": "2026-12-27",
-  "hours": null,
-  "cost": 324000,
-  "real_cost": 324000,
-  "capacity": 200,
-  "registered": 14,
-  "empl_rate3": 15.957,
-  "empl_rate6": 2.66,
-  "empl_source": null,
-  "satisfaction": 84.1,
-  "grade": "",
-  "tags": [
-   "ai"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000539913&tracseTme=57&crseTracseSe=C0105&trainstCstmrId=500020053385",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-11-16T00:40:44+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20250000501462",
-  "round": "24",
-  "program": "C0104",
-  "title": "생성형AI와 챗GPT를 활용한 빅데이터 분석 & 자동화 시스템 구축",
-  "org_name": "두드림컴퓨터학원",
-  "inst_id": "500020055633",
-  "ncs_cd": "20010209",
-  "region": "경기 성남시 분당구",
-  "address": "경기 성남시 분당구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-04-01",
-  "hours": null,
-  "cost": 9493000,
-  "real_cost": 9493000,
-  "capacity": 20,
-  "registered": 0,
-  "empl_rate3": 20.0,
-  "empl_rate6": null,
-  "empl_source": "이전 1개 회차 평균(수료 9명)",
-  "satisfaction": 93.5,
-  "grade": "",
-  "tags": [
-   "data",
-   "ai"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000501462&tracseTme=24&crseTracseSe=C0061&trainstCstmrId=500020055633",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20250000501479",
-  "round": "27",
-  "program": "C0104",
-  "title": "심화_생성형 AI와 AWS 클라우드를 활용한 풀스택 & 자동화 실무 개발",
-  "org_name": "두드림컴퓨터학원",
-  "inst_id": "500020055633",
-  "ncs_cd": "20010202",
-  "region": "경기 성남시 분당구",
-  "address": "경기 성남시 분당구",
-  "mode": "집체",
-  "start_date": "2026-11-28",
-  "end_date": "2027-01-10",
-  "hours": null,
-  "cost": 5082880,
-  "real_cost": 5082880,
-  "capacity": 20,
-  "registered": 0,
-  "empl_rate3": 29.1,
-  "empl_rate6": 66.7,
-  "empl_source": "이전 2개 회차 평균(수료 10명)",
-  "satisfaction": 92.3,
-  "grade": "",
-  "tags": [
-   "ai",
-   "web",
-   "cloud"
-  ],
-  "link": "https://www.work24.go.kr/hr/a/a/3100/selectTracseDetl.do?tracseId=AIG20250000501479&tracseTme=27&crseTracseSe=C0061&trainstCstmrId=500020055633",
-  "status": "모집중",
-  "is_sample": 0,
-  "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
- },
- {
-  "course_id": "AIG20250000501596",
   "round": "4",
   "program": "C0104",
   "title": "심화_생성형AI를 통한 데이터분석 RPA 자동화 서비스 플랫폼 개발과정",
@@ -425,7 +30,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T10:53:49+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501516",
@@ -458,7 +63,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-16T23:13:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501475",
@@ -492,7 +97,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-16T23:13:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498248",
@@ -524,7 +129,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-16T23:13:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501462",
@@ -557,7 +162,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501479",
@@ -591,7 +196,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580405",
@@ -623,7 +228,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459267",
@@ -656,7 +261,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000562927",
@@ -689,7 +294,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459268",
@@ -721,7 +326,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459409",
@@ -754,7 +359,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501415",
@@ -788,7 +393,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000574544",
@@ -820,7 +425,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580421",
@@ -853,7 +458,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580422",
@@ -885,7 +490,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459409",
@@ -918,7 +523,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498248",
@@ -950,7 +555,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501520",
@@ -973,7 +578,7 @@
   "empl_rate3": 58.8,
   "empl_rate6": null,
   "empl_source": "이전 2개 회차 평균(수료 19명)",
-  "satisfaction": 90.0,
+  "satisfaction": 89.9,
   "grade": "",
   "tags": [
    "ai",
@@ -983,7 +588,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501516",
@@ -1016,7 +621,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498209",
@@ -1049,7 +654,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501473",
@@ -1083,7 +688,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498198",
@@ -1115,7 +720,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581130",
@@ -1147,7 +752,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501715",
@@ -1180,7 +785,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501345",
@@ -1213,7 +818,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501639",
@@ -1245,7 +850,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000567295",
@@ -1277,7 +882,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581142",
@@ -1310,7 +915,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501462",
@@ -1343,7 +948,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581140",
@@ -1375,7 +980,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498182",
@@ -1408,7 +1013,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498213",
@@ -1442,7 +1047,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498258",
@@ -1461,11 +1066,11 @@
   "cost": 4673920,
   "real_cost": 4673920,
   "capacity": 20,
-  "registered": 13,
+  "registered": 14,
   "empl_rate3": 28.4,
   "empl_rate6": 57.7,
   "empl_source": "이전 5개 회차 평균(수료 53명)",
-  "satisfaction": 92.4,
+  "satisfaction": 91.5,
   "grade": "",
   "tags": [
    "ai"
@@ -1474,7 +1079,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501622",
@@ -1509,7 +1114,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498128",
@@ -1542,7 +1147,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501596",
@@ -1575,7 +1180,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T10:53:49+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498088",
@@ -1609,7 +1214,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T10:53:49+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000458999",
@@ -1632,7 +1237,7 @@
   "empl_rate3": 15.8,
   "empl_rate6": 36.0,
   "empl_source": "이전 5개 회차 평균(수료 81명)",
-  "satisfaction": 80.5,
+  "satisfaction": 80.0,
   "grade": "",
   "tags": [
    "data",
@@ -1642,7 +1247,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-13T02:23:45+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501352",
@@ -1676,7 +1281,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-13T02:23:45+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501475",
@@ -1710,7 +1315,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-14T23:37:33+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498248",
@@ -1742,7 +1347,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-16T23:13:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459292",
@@ -1774,7 +1379,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T23:36:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459097",
@@ -1806,7 +1411,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-22T23:51:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459311",
@@ -1838,7 +1443,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-23T23:44:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501486",
@@ -1871,7 +1476,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-27T00:12:43+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459077",
@@ -1905,7 +1510,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-28T00:13:49+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580210",
@@ -1937,7 +1542,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-29T00:34:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581202",
@@ -1969,7 +1574,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-03T02:44:56+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581208",
@@ -2002,7 +1607,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-04T01:00:47+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581207",
@@ -2035,7 +1640,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-05T01:15:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459311",
@@ -2067,7 +1672,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-06T01:20:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580210",
@@ -2099,7 +1704,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-10T03:07:52+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501454",
@@ -2132,7 +1737,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459064",
@@ -2164,7 +1769,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459290",
@@ -2196,7 +1801,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-14T01:13:57+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498084",
@@ -2229,7 +1834,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-14T01:13:57+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000544931",
@@ -2261,7 +1866,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-16T00:40:44+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000540073",
@@ -2294,7 +1899,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-16T00:40:44+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539951",
@@ -2313,7 +1918,7 @@
   "cost": 496100,
   "real_cost": 496100,
   "capacity": 30,
-  "registered": 4,
+  "registered": 8,
   "empl_rate3": 25.197,
   "empl_rate6": 33.858,
   "empl_source": null,
@@ -2326,7 +1931,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539950",
@@ -2345,7 +1950,7 @@
   "cost": 447700,
   "real_cost": 447700,
   "capacity": 30,
-  "registered": 10,
+  "registered": 12,
   "empl_rate3": 14.634,
   "empl_rate6": 21.951,
   "empl_source": null,
@@ -2359,7 +1964,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539949",
@@ -2378,7 +1983,7 @@
   "cost": 459800,
   "real_cost": 459800,
   "capacity": 30,
-  "registered": 15,
+  "registered": 19,
   "empl_rate3": 13.59,
   "empl_rate6": 23.077,
   "empl_source": null,
@@ -2391,7 +1996,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459381",
@@ -2424,7 +2029,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501462",
@@ -2457,7 +2062,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580400",
@@ -2490,7 +2095,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499634",
@@ -2522,7 +2127,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543179",
@@ -2555,7 +2160,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501479",
@@ -2589,7 +2194,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459058",
@@ -2622,7 +2227,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498099",
@@ -2656,7 +2261,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498073",
@@ -2689,7 +2294,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459167",
@@ -2721,7 +2326,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498303",
@@ -2744,7 +2349,7 @@
   "empl_rate3": 36.9,
   "empl_rate6": 46.2,
   "empl_source": "이전 4개 회차 평균(수료 46명)",
-  "satisfaction": 77.8,
+  "satisfaction": 78.2,
   "grade": "",
   "tags": [
    "manufacturing"
@@ -2753,7 +2358,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501473",
@@ -2787,7 +2392,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501379",
@@ -2820,7 +2425,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498102",
@@ -2852,7 +2457,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-13T02:23:45+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498225",
@@ -2885,7 +2490,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-14T00:05:41+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498095",
@@ -2919,7 +2524,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T00:05:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501529",
@@ -2952,7 +2557,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539893",
@@ -2971,7 +2576,7 @@
   "cost": 500000,
   "real_cost": 500000,
   "capacity": 250,
-  "registered": 56,
+  "registered": 68,
   "empl_rate3": 20.0,
   "empl_rate6": 25.299,
   "empl_source": null,
@@ -2984,7 +2589,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543173",
@@ -3016,7 +2621,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499112",
@@ -3048,7 +2653,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-20T01:59:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499028",
@@ -3080,7 +2685,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-20T01:59:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499102",
@@ -3099,7 +2704,7 @@
   "cost": 490000,
   "real_cost": 490000,
   "capacity": 100,
-  "registered": 61,
+  "registered": 70,
   "empl_rate3": 21.176,
   "empl_rate6": 15.294,
   "empl_source": null,
@@ -3112,7 +2717,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499099",
@@ -3131,7 +2736,7 @@
   "cost": 490000,
   "real_cost": 490000,
   "capacity": 100,
-  "registered": 42,
+  "registered": 50,
   "empl_rate3": 26.115,
   "empl_rate6": 24.204,
   "empl_source": null,
@@ -3144,7 +2749,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545756",
@@ -3163,7 +2768,7 @@
   "cost": 490000,
   "real_cost": 490000,
   "capacity": 100,
-  "registered": 4,
+  "registered": 5,
   "empl_rate3": 13.333,
   "empl_rate6": 0.0,
   "empl_source": null,
@@ -3177,7 +2782,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499092",
@@ -3209,7 +2814,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545921",
@@ -3242,7 +2847,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501462",
@@ -3275,7 +2880,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545906",
@@ -3307,7 +2912,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501479",
@@ -3341,7 +2946,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543180",
@@ -3373,7 +2978,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543179",
@@ -3406,7 +3011,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499634",
@@ -3438,7 +3043,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459113",
@@ -3473,7 +3078,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501473",
@@ -3507,7 +3112,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459298",
@@ -3541,7 +3146,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498076",
@@ -3573,7 +3178,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498084",
@@ -3606,7 +3211,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459122",
@@ -3638,7 +3243,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501481",
@@ -3661,7 +3266,7 @@
   "empl_rate3": 50.6,
   "empl_rate6": 66.7,
   "empl_source": "이전 2개 회차 평균(수료 15명)",
-  "satisfaction": 74.2,
+  "satisfaction": 74.9,
   "grade": "",
   "tags": [
    "cloud",
@@ -3671,7 +3276,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -3691,8 +3296,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 3,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -3704,7 +3309,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -3724,8 +3329,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 1,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -3736,7 +3341,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498902",
@@ -3768,7 +3373,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498897",
@@ -3800,7 +3405,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000578396",
@@ -3832,7 +3437,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-14T00:05:41+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499225",
@@ -3852,8 +3457,8 @@
   "real_cost": 330000,
   "capacity": 30,
   "registered": 1,
-  "empl_rate3": 30.693,
-  "empl_rate6": 48.515,
+  "empl_rate3": 30.392,
+  "empl_rate6": 48.039,
   "empl_source": null,
   "satisfaction": 81.4,
   "grade": "",
@@ -3865,7 +3470,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-18T22:43:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543159",
@@ -3898,7 +3503,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T00:05:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501497",
@@ -3932,7 +3537,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-21T23:52:59+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539964",
@@ -3952,8 +3557,8 @@
   "real_cost": 480000,
   "capacity": 200,
   "registered": 39,
-  "empl_rate3": 13.333,
-  "empl_rate6": 5.556,
+  "empl_rate3": 14.286,
+  "empl_rate6": 5.102,
   "empl_source": null,
   "satisfaction": 90.2,
   "grade": "",
@@ -3964,7 +3569,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-03T02:44:56+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539903",
@@ -3984,8 +3589,8 @@
   "real_cost": 490000,
   "capacity": 200,
   "registered": 29,
-  "empl_rate3": 17.526,
-  "empl_rate6": 16.495,
+  "empl_rate3": 18.0,
+  "empl_rate6": 16.0,
   "empl_source": null,
   "satisfaction": 90.9,
   "grade": "",
@@ -3997,7 +3602,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-03T02:44:56+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499217",
@@ -4029,7 +3634,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-03T02:44:56+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459064",
@@ -4061,7 +3666,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543158",
@@ -4093,7 +3698,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499606",
@@ -4125,7 +3730,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545864",
@@ -4158,7 +3763,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545491",
@@ -4191,7 +3796,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499351",
@@ -4212,7 +3817,7 @@
   "capacity": 50,
   "registered": 6,
   "empl_rate3": 12.95,
-  "empl_rate6": 17.986,
+  "empl_rate6": 19.424,
   "empl_source": null,
   "satisfaction": 87.3,
   "grade": "",
@@ -4223,7 +3828,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000544634",
@@ -4244,9 +3849,9 @@
   "capacity": 500,
   "registered": 67,
   "empl_rate3": 26.966,
-  "empl_rate6": null,
+  "empl_rate6": 5.618,
   "empl_source": null,
-  "satisfaction": 89.0,
+  "satisfaction": 89.1,
   "grade": "",
   "tags": [
    "data",
@@ -4256,7 +3861,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000540059",
@@ -4289,7 +3894,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545842",
@@ -4321,7 +3926,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539967",
@@ -4341,8 +3946,8 @@
   "real_cost": 400000,
   "capacity": 200,
   "registered": 0,
-  "empl_rate3": 22.308,
-  "empl_rate6": 20.769,
+  "empl_rate3": 20.946,
+  "empl_rate6": 18.243,
   "empl_source": null,
   "satisfaction": 92.5,
   "grade": "",
@@ -4353,7 +3958,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-20T01:59:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539887",
@@ -4385,7 +3990,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539888",
@@ -4405,8 +4010,8 @@
   "real_cost": 335000,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 26.667,
-  "empl_rate6": 17.778,
+  "empl_rate3": 26.351,
+  "empl_rate6": 16.216,
   "empl_source": null,
   "satisfaction": 91.9,
   "grade": "",
@@ -4417,7 +4022,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539886",
@@ -4449,7 +4054,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-25T03:55:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539889",
@@ -4469,8 +4074,8 @@
   "real_cost": 345000,
   "capacity": 50,
   "registered": 4,
-  "empl_rate3": 22.951,
-  "empl_rate6": 15.847,
+  "empl_rate3": 22.843,
+  "empl_rate6": 14.721,
   "empl_source": null,
   "satisfaction": 92.5,
   "grade": "",
@@ -4483,7 +4088,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-25T03:55:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501462",
@@ -4516,7 +4121,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498267",
@@ -4548,7 +4153,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501479",
@@ -4582,7 +4187,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501473",
@@ -4616,7 +4221,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498146",
@@ -4648,7 +4253,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000579888",
@@ -4680,7 +4285,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498095",
@@ -4714,7 +4319,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T00:05:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501370",
@@ -4747,7 +4352,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T23:36:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501529",
@@ -4780,7 +4385,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499623",
@@ -4803,7 +4408,7 @@
   "empl_rate3": 19.231,
   "empl_rate6": 15.385,
   "empl_source": null,
-  "satisfaction": 88.2,
+  "satisfaction": 85.0,
   "grade": "",
   "tags": [
    "web"
@@ -4812,7 +4417,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539888",
@@ -4832,8 +4437,8 @@
   "real_cost": 335000,
   "capacity": 50,
   "registered": 27,
-  "empl_rate3": 26.667,
-  "empl_rate6": 17.778,
+  "empl_rate3": 26.351,
+  "empl_rate6": 16.216,
   "empl_source": null,
   "satisfaction": 91.9,
   "grade": "",
@@ -4844,7 +4449,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539887",
@@ -4876,7 +4481,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539889",
@@ -4896,8 +4501,8 @@
   "real_cost": 345000,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 22.951,
-  "empl_rate6": 15.847,
+  "empl_rate3": 22.843,
+  "empl_rate6": 14.721,
   "empl_source": null,
   "satisfaction": 92.5,
   "grade": "",
@@ -4910,7 +4515,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-25T03:55:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539886",
@@ -4942,7 +4547,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-25T03:55:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501462",
@@ -4975,7 +4580,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501479",
@@ -5009,7 +4614,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501473",
@@ -5043,7 +4648,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501462",
@@ -5076,7 +4681,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501479",
@@ -5110,7 +4715,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539913",
@@ -5142,7 +4747,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-23T01:22:37+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501475",
@@ -5176,7 +4781,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580420",
@@ -5209,7 +4814,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501516",
@@ -5242,7 +4847,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498182",
@@ -5275,7 +4880,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501646",
@@ -5308,7 +4913,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501473",
@@ -5342,7 +4947,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459209",
@@ -5374,7 +4979,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501445",
@@ -5406,7 +5011,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581161",
@@ -5438,7 +5043,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459278",
@@ -5470,7 +5075,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501352",
@@ -5504,7 +5109,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-14T00:05:41+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580431",
@@ -5536,7 +5141,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-16T23:13:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459077",
@@ -5570,7 +5175,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T00:05:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459064",
@@ -5602,7 +5207,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459290",
@@ -5634,7 +5239,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-14T01:13:57+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000544931",
@@ -5666,7 +5271,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-23T01:22:37+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000540073",
@@ -5699,7 +5304,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-23T01:22:37+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498108",
@@ -5732,7 +5337,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539952",
@@ -5764,7 +5369,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539956",
@@ -5783,7 +5388,7 @@
   "cost": 399300,
   "real_cost": 399300,
   "capacity": 30,
-  "registered": 7,
+  "registered": 10,
   "empl_rate3": 16.19,
   "empl_rate6": 28.333,
   "empl_source": null,
@@ -5797,7 +5402,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459167",
@@ -5829,7 +5434,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459360",
@@ -5862,7 +5467,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501473",
@@ -5896,7 +5501,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498079",
@@ -5929,7 +5534,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498253",
@@ -5964,7 +5569,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498303",
@@ -5987,7 +5592,7 @@
   "empl_rate3": 36.9,
   "empl_rate6": 46.2,
   "empl_source": "이전 4개 회차 평균(수료 46명)",
-  "satisfaction": 77.8,
+  "satisfaction": 78.2,
   "grade": "",
   "tags": [
    "manufacturing"
@@ -5996,7 +5601,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498095",
@@ -6030,7 +5635,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T00:05:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459129",
@@ -6062,7 +5667,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-22T23:51:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501657",
@@ -6095,7 +5700,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-10T03:07:52+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501529",
@@ -6128,7 +5733,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539893",
@@ -6160,7 +5765,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543173",
@@ -6192,7 +5797,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000562962",
@@ -6225,7 +5830,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-25T03:55:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501400",
@@ -6258,7 +5863,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498248",
@@ -6290,7 +5895,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498278",
@@ -6324,7 +5929,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459113",
@@ -6359,7 +5964,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459038",
@@ -6392,7 +5997,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501473",
@@ -6426,7 +6031,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459298",
@@ -6460,7 +6065,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501434",
@@ -6493,7 +6098,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501428",
@@ -6526,7 +6131,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580400",
@@ -6559,7 +6164,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -6579,8 +6184,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -6592,7 +6197,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498897",
@@ -6624,7 +6229,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -6644,8 +6249,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 2,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -6656,7 +6261,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498902",
@@ -6688,7 +6293,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499225",
@@ -6708,8 +6313,8 @@
   "real_cost": 330000,
   "capacity": 30,
   "registered": 0,
-  "empl_rate3": 30.693,
-  "empl_rate6": 48.515,
+  "empl_rate3": 30.392,
+  "empl_rate6": 48.039,
   "empl_source": null,
   "satisfaction": 81.4,
   "grade": "",
@@ -6721,7 +6326,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-18T22:43:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498368",
@@ -6754,7 +6359,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-21T23:52:59+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539964",
@@ -6774,8 +6379,8 @@
   "real_cost": 480000,
   "capacity": 200,
   "registered": 5,
-  "empl_rate3": 13.333,
-  "empl_rate6": 5.556,
+  "empl_rate3": 14.286,
+  "empl_rate6": 5.102,
   "empl_source": null,
   "satisfaction": 90.2,
   "grade": "",
@@ -6786,7 +6391,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-10T03:07:52+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539903",
@@ -6806,8 +6411,8 @@
   "real_cost": 490000,
   "capacity": 200,
   "registered": 5,
-  "empl_rate3": 17.526,
-  "empl_rate6": 16.495,
+  "empl_rate3": 18.0,
+  "empl_rate6": 16.0,
   "empl_source": null,
   "satisfaction": 90.9,
   "grade": "",
@@ -6819,7 +6424,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-10T03:07:52+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499217",
@@ -6851,7 +6456,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-10T03:07:52+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459064",
@@ -6883,7 +6488,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543158",
@@ -6915,7 +6520,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499606",
@@ -6947,7 +6552,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543159",
@@ -6980,7 +6585,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000562817",
@@ -7013,7 +6618,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-14T01:13:57+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000540059",
@@ -7046,7 +6651,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545842",
@@ -7078,7 +6683,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545491",
@@ -7111,7 +6716,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545864",
@@ -7144,7 +6749,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501529",
@@ -7177,7 +6782,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459301",
@@ -7210,7 +6815,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498267",
@@ -7242,7 +6847,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498095",
@@ -7276,7 +6881,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T00:05:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501473",
@@ -7310,7 +6915,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-23T23:44:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459310",
@@ -7333,7 +6938,7 @@
   "empl_rate3": 20.0,
   "empl_rate6": 32.3,
   "empl_source": "이전 9개 회차 평균(수료 346명)",
-  "satisfaction": 89.4,
+  "satisfaction": 89.5,
   "grade": "",
   "tags": [
    "ai"
@@ -7342,7 +6947,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-30T00:33:32+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459325",
@@ -7374,7 +6979,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-06T01:20:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499462",
@@ -7395,7 +7000,7 @@
   "capacity": 1000,
   "registered": 0,
   "empl_rate3": 8.469,
-  "empl_rate6": 16.287,
+  "empl_rate6": 17.264,
   "empl_source": null,
   "satisfaction": 79.7,
   "grade": "",
@@ -7406,7 +7011,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545806",
@@ -7438,7 +7043,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-12T02:06:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581128",
@@ -7471,7 +7076,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459227",
@@ -7503,7 +7108,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498182",
@@ -7536,7 +7141,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459122",
@@ -7568,7 +7173,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501345",
@@ -7601,7 +7206,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501721",
@@ -7634,7 +7239,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459402",
@@ -7666,7 +7271,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-14T23:37:33+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501473",
@@ -7700,7 +7305,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-23T23:44:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459077",
@@ -7734,7 +7339,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-28T00:13:49+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459133",
@@ -7768,7 +7373,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-05T01:15:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498223",
@@ -7800,7 +7405,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459118",
@@ -7832,7 +7437,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501456",
@@ -7865,7 +7470,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459017",
@@ -7888,7 +7493,7 @@
   "empl_rate3": 21.2,
   "empl_rate6": 52.7,
   "empl_source": "이전 6개 회차 평균(수료 96명)",
-  "satisfaction": 84.3,
+  "satisfaction": 84.4,
   "grade": "",
   "tags": [
    "ai",
@@ -7898,7 +7503,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498084",
@@ -7931,7 +7536,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-14T01:13:57+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459066",
@@ -7963,7 +7568,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-21T01:56:48+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581159",
@@ -7995,7 +7600,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581162",
@@ -8027,7 +7632,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459427",
@@ -8059,7 +7664,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-25T03:55:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459129",
@@ -8091,7 +7696,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498095",
@@ -8125,7 +7730,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459293",
@@ -8157,7 +7762,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498079",
@@ -8190,7 +7795,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498303",
@@ -8213,7 +7818,7 @@
   "empl_rate3": 36.9,
   "empl_rate6": 46.2,
   "empl_source": "이전 4개 회차 평균(수료 46명)",
-  "satisfaction": 77.8,
+  "satisfaction": 78.2,
   "grade": "",
   "tags": [
    "manufacturing"
@@ -8222,7 +7827,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501529",
@@ -8255,7 +7860,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-21T23:52:59+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501436",
@@ -8287,7 +7892,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-21T23:52:59+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501393",
@@ -8319,7 +7924,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-27T00:12:43+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459209",
@@ -8351,7 +7956,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-05T01:15:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459307",
@@ -8385,7 +7990,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459307",
@@ -8419,7 +8024,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501447",
@@ -8453,7 +8058,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-20T01:59:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501447",
@@ -8487,7 +8092,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-20T01:59:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459352",
@@ -8519,7 +8124,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581141",
@@ -8551,7 +8156,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498104",
@@ -8583,7 +8188,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498209",
@@ -8616,7 +8221,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459038",
@@ -8649,7 +8254,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459113",
@@ -8684,7 +8289,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501434",
@@ -8717,7 +8322,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498084",
@@ -8750,7 +8355,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459187",
@@ -8782,7 +8387,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -8802,8 +8407,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 1,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -8814,7 +8419,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498902",
@@ -8846,7 +8451,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -8866,8 +8471,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -8879,7 +8484,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498897",
@@ -8911,7 +8516,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499225",
@@ -8931,8 +8536,8 @@
   "real_cost": 330000,
   "capacity": 30,
   "registered": 0,
-  "empl_rate3": 30.693,
-  "empl_rate6": 48.515,
+  "empl_rate3": 30.392,
+  "empl_rate6": 48.039,
   "empl_source": null,
   "satisfaction": 81.4,
   "grade": "",
@@ -8944,7 +8549,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-18T22:43:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459097",
@@ -8976,7 +8581,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-22T23:51:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545828",
@@ -9010,7 +8615,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-06T01:20:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543159",
@@ -9043,7 +8648,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543158",
@@ -9075,7 +8680,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499606",
@@ -9107,7 +8712,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539964",
@@ -9127,8 +8732,8 @@
   "real_cost": 480000,
   "capacity": 200,
   "registered": 0,
-  "empl_rate3": 13.333,
-  "empl_rate6": 5.556,
+  "empl_rate3": 14.286,
+  "empl_rate6": 5.102,
   "empl_source": null,
   "satisfaction": 90.2,
   "grade": "",
@@ -9139,7 +8744,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-16T00:40:44+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499217",
@@ -9171,7 +8776,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-16T00:40:44+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539903",
@@ -9191,8 +8796,8 @@
   "real_cost": 490000,
   "capacity": 200,
   "registered": 0,
-  "empl_rate3": 17.526,
-  "empl_rate6": 16.495,
+  "empl_rate3": 18.0,
+  "empl_rate6": 16.0,
   "empl_source": null,
   "satisfaction": 90.9,
   "grade": "",
@@ -9204,7 +8809,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-16T00:40:44+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000540059",
@@ -9237,7 +8842,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545842",
@@ -9269,7 +8874,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000563403",
@@ -9302,7 +8907,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-19T02:13:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499351",
@@ -9323,7 +8928,7 @@
   "capacity": 50,
   "registered": 0,
   "empl_rate3": 12.95,
-  "empl_rate6": 17.986,
+  "empl_rate6": 19.424,
   "empl_source": null,
   "satisfaction": 87.3,
   "grade": "",
@@ -9334,7 +8939,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498253",
@@ -9369,7 +8974,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580424",
@@ -9401,7 +9006,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580420",
@@ -9434,7 +9039,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000562832",
@@ -9467,7 +9072,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-27T00:12:43+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459183",
@@ -9499,7 +9104,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-27T00:12:43+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580149",
@@ -9531,7 +9136,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-29T00:34:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501724",
@@ -9564,7 +9169,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-30T00:33:32+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545828",
@@ -9598,7 +9203,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-06T01:20:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000574169",
@@ -9630,7 +9235,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581201",
@@ -9662,7 +9267,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-19T02:13:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580045",
@@ -9695,7 +9300,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-19T02:13:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581201",
@@ -9727,7 +9332,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000577067",
@@ -9759,7 +9364,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459235",
@@ -9791,7 +9396,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580420",
@@ -9824,7 +9429,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498267",
@@ -9856,7 +9461,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498108",
@@ -9889,7 +9494,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459253",
@@ -9923,7 +9528,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498182",
@@ -9956,7 +9561,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501694",
@@ -9988,7 +9593,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501520",
@@ -10011,7 +9616,7 @@
   "empl_rate3": 58.8,
   "empl_rate6": null,
   "empl_source": "이전 2개 회차 평균(수료 19명)",
-  "satisfaction": 90.0,
+  "satisfaction": 89.9,
   "grade": "",
   "tags": [
    "ai",
@@ -10021,7 +9626,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501576",
@@ -10054,7 +9659,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-23T23:44:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459077",
@@ -10088,7 +9693,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-28T00:13:49+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498183",
@@ -10121,7 +9726,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-28T00:13:49+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000562604",
@@ -10144,7 +9749,7 @@
   "empl_rate3": null,
   "empl_rate6": null,
   "empl_source": null,
-  "satisfaction": 93.5,
+  "satisfaction": 93.7,
   "grade": "",
   "tags": [
    "ai",
@@ -10154,7 +9759,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-29T00:34:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459012",
@@ -10186,7 +9791,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-04T01:00:47+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000543145",
@@ -10218,7 +9823,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-04T01:00:47+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000543140",
@@ -10250,7 +9855,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-07T00:35:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459366",
@@ -10284,7 +9889,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-12T02:06:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581158",
@@ -10307,7 +9912,7 @@
   "empl_rate3": null,
   "empl_rate6": null,
   "empl_source": null,
-  "satisfaction": 78.1,
+  "satisfaction": 78.0,
   "grade": "",
   "tags": [
    "ai",
@@ -10317,7 +9922,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000458997",
@@ -10349,7 +9954,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000458996",
@@ -10381,7 +9986,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000501230",
@@ -10413,7 +10018,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459059",
@@ -10446,7 +10051,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501754",
@@ -10479,7 +10084,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459185",
@@ -10511,7 +10116,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-19T02:13:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501779",
@@ -10545,7 +10150,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-20T01:59:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459062",
@@ -10577,7 +10182,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501400",
@@ -10610,7 +10215,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459129",
@@ -10642,7 +10247,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459038",
@@ -10675,7 +10280,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498353",
@@ -10709,7 +10314,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501374",
@@ -10741,7 +10346,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459086",
@@ -10773,7 +10378,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501781",
@@ -10806,7 +10411,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498172",
@@ -10839,7 +10444,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-21T23:52:59+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498374",
@@ -10871,7 +10476,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-22T23:51:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459097",
@@ -10903,7 +10508,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-29T00:34:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498335",
@@ -10935,7 +10540,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-31T00:19:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000567190",
@@ -10968,7 +10573,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-06T01:20:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000501227",
@@ -11000,7 +10605,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-07T00:35:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581146",
@@ -11033,7 +10638,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-19T02:13:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000501219",
@@ -11066,7 +10671,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-20T01:59:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498079",
@@ -11099,7 +10704,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498267",
@@ -11131,7 +10736,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580425",
@@ -11164,7 +10769,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459113",
@@ -11199,7 +10804,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459307",
@@ -11233,7 +10838,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -11253,8 +10858,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -11266,7 +10871,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498897",
@@ -11298,7 +10903,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -11318,8 +10923,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 1,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -11330,7 +10935,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498902",
@@ -11362,7 +10967,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459303",
@@ -11394,7 +10999,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-04T01:00:47+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498402",
@@ -11426,7 +11031,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-10T03:07:52+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543159",
@@ -11459,7 +11064,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543158",
@@ -11491,7 +11096,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499606",
@@ -11523,7 +11128,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498302",
@@ -11555,7 +11160,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539903",
@@ -11575,8 +11180,8 @@
   "real_cost": 490000,
   "capacity": 200,
   "registered": 0,
-  "empl_rate3": 17.526,
-  "empl_rate6": 16.495,
+  "empl_rate3": 18.0,
+  "empl_rate6": 16.0,
   "empl_source": null,
   "satisfaction": 90.9,
   "grade": "",
@@ -11588,7 +11193,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-23T01:22:37+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539964",
@@ -11608,8 +11213,8 @@
   "real_cost": 480000,
   "capacity": 200,
   "registered": 1,
-  "empl_rate3": 13.333,
-  "empl_rate6": 5.556,
+  "empl_rate3": 14.286,
+  "empl_rate6": 5.102,
   "empl_source": null,
   "satisfaction": 90.2,
   "grade": "",
@@ -11620,7 +11225,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-23T01:22:37+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499217",
@@ -11652,7 +11257,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-23T01:22:37+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501434",
@@ -11685,7 +11290,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000578382",
@@ -11717,7 +11322,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498267",
@@ -11749,7 +11354,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498302",
@@ -11781,7 +11386,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459301",
@@ -11814,7 +11419,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545806",
@@ -11846,7 +11451,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501622",
@@ -11881,7 +11486,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498073",
@@ -11914,7 +11519,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459167",
@@ -11946,7 +11551,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459122",
@@ -11978,7 +11583,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459402",
@@ -12010,7 +11615,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459267",
@@ -12043,7 +11648,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459268",
@@ -12075,7 +11680,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459422",
@@ -12107,7 +11712,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501460",
@@ -12140,7 +11745,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498182",
@@ -12173,7 +11778,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498223",
@@ -12205,7 +11810,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501460",
@@ -12238,7 +11843,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459301",
@@ -12271,7 +11876,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501559",
@@ -12304,7 +11909,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501373",
@@ -12337,7 +11942,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000568364",
@@ -12369,7 +11974,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580428",
@@ -12402,7 +12007,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501352",
@@ -12436,7 +12041,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-14T00:05:41+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000567295",
@@ -12468,7 +12073,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-14T23:37:33+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459104",
@@ -12501,7 +12106,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-16T23:13:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498156",
@@ -12535,7 +12140,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-29T00:34:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498350",
@@ -12567,7 +12172,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-29T00:34:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501640",
@@ -12599,7 +12204,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-30T00:33:32+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459124",
@@ -12631,7 +12236,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-31T00:19:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459123",
@@ -12663,7 +12268,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-31T00:19:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000501208",
@@ -12695,7 +12300,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-31T00:19:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459174",
@@ -12729,7 +12334,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-05T01:15:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459140",
@@ -12761,7 +12366,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-05T01:15:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498108",
@@ -12794,7 +12399,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-05T01:15:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459422",
@@ -12826,7 +12431,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-06T01:20:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459422",
@@ -12858,7 +12463,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-06T01:20:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459422",
@@ -12890,7 +12495,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-06T01:20:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498141",
@@ -12923,7 +12528,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-12T02:06:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580428",
@@ -12956,7 +12561,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501469",
@@ -12989,7 +12594,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-19T02:13:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581131",
@@ -13021,7 +12626,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581127",
@@ -13053,7 +12658,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000543108",
@@ -13085,7 +12690,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501481",
@@ -13108,7 +12713,7 @@
   "empl_rate3": 50.6,
   "empl_rate6": 66.7,
   "empl_source": "이전 2개 회차 평균(수료 15명)",
-  "satisfaction": 74.2,
+  "satisfaction": 74.9,
   "grade": "",
   "tags": [
    "cloud",
@@ -13118,7 +12723,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459298",
@@ -13152,7 +12757,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498362",
@@ -13185,7 +12790,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000577071",
@@ -13217,7 +12822,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580421",
@@ -13250,7 +12855,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000562927",
@@ -13283,7 +12888,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580422",
@@ -13315,7 +12920,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000574544",
@@ -13347,7 +12952,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580405",
@@ -13379,7 +12984,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501622",
@@ -13414,7 +13019,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459298",
@@ -13448,7 +13053,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459038",
@@ -13481,7 +13086,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501663",
@@ -13513,7 +13118,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000501238",
@@ -13546,7 +13151,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000562948",
@@ -13578,7 +13183,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-14T23:37:33+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580427",
@@ -13611,7 +13216,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-16T23:13:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000573807",
@@ -13644,7 +13249,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-28T00:13:49+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501694",
@@ -13676,7 +13281,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-29T00:34:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498115",
@@ -13708,7 +13313,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-30T00:33:32+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501400",
@@ -13741,7 +13346,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-31T00:19:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498338",
@@ -13774,7 +13379,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-31T00:19:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000501197",
@@ -13806,7 +13411,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-10T03:07:52+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498066",
@@ -13841,7 +13446,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-12T02:06:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501476",
@@ -13873,7 +13478,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-12T02:06:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498142",
@@ -13906,7 +13511,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-12T02:06:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459335",
@@ -13938,7 +13543,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-12T02:06:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581133",
@@ -13972,7 +13577,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459283",
@@ -13991,7 +13596,7 @@
   "cost": 22687500,
   "real_cost": 22687500,
   "capacity": 80,
-  "registered": 5,
+  "registered": 6,
   "empl_rate3": 36.4,
   "empl_rate6": 67.7,
   "empl_source": "이전 11개 회차 평균(수료 157명)",
@@ -14005,7 +13610,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459302",
@@ -14028,7 +13633,7 @@
   "empl_rate3": 31.4,
   "empl_rate6": 63.7,
   "empl_source": "이전 13개 회차 평균(수료 288명)",
-  "satisfaction": 83.2,
+  "satisfaction": 83.4,
   "grade": "",
   "tags": [
    "data",
@@ -14038,7 +13643,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459258",
@@ -14070,7 +13675,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459351",
@@ -14102,7 +13707,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000577068",
@@ -14134,7 +13739,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000572833",
@@ -14166,7 +13771,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000577068",
@@ -14198,7 +13803,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000572833",
@@ -14230,7 +13835,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498079",
@@ -14263,7 +13868,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501703",
@@ -14296,7 +13901,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501434",
@@ -14329,7 +13934,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498253",
@@ -14364,7 +13969,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498123",
@@ -14397,7 +14002,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459113",
@@ -14432,7 +14037,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459115",
@@ -14464,7 +14069,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498225",
@@ -14497,7 +14102,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459109",
@@ -14529,7 +14134,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459111",
@@ -14562,7 +14167,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459114",
@@ -14594,7 +14199,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -14614,8 +14219,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -14626,7 +14231,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498902",
@@ -14658,7 +14263,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -14678,8 +14283,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -14691,7 +14296,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498897",
@@ -14723,7 +14328,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501509",
@@ -14755,7 +14360,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-13T02:23:45+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499225",
@@ -14775,8 +14380,8 @@
   "real_cost": 330000,
   "capacity": 30,
   "registered": 0,
-  "empl_rate3": 30.693,
-  "empl_rate6": 48.515,
+  "empl_rate3": 30.392,
+  "empl_rate6": 48.039,
   "empl_source": null,
   "satisfaction": 81.4,
   "grade": "",
@@ -14788,7 +14393,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-18T22:43:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581209",
@@ -14821,7 +14426,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T00:05:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498090",
@@ -14844,7 +14449,7 @@
   "empl_rate3": 23.5,
   "empl_rate6": 66.3,
   "empl_source": "이전 6개 회차 평균(수료 74명)",
-  "satisfaction": 92.5,
+  "satisfaction": 92.9,
   "grade": "",
   "tags": [
    "ai"
@@ -14853,7 +14458,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T23:36:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581208",
@@ -14886,7 +14491,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-05T01:15:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543158",
@@ -14918,7 +14523,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000543159",
@@ -14951,7 +14556,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000499606",
@@ -14983,7 +14588,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498072",
@@ -15015,7 +14620,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-12T02:06:14+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459414",
@@ -15049,7 +14654,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000566958",
@@ -15082,7 +14687,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580423",
@@ -15114,7 +14719,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000501254",
@@ -15147,7 +14752,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459368",
@@ -15180,7 +14785,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-20T01:59:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581130",
@@ -15212,7 +14817,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-21T01:56:48+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581202",
@@ -15244,7 +14849,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581207",
@@ -15277,7 +14882,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-24T05:07:30+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498342",
@@ -15309,7 +14914,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-25T03:55:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000572833",
@@ -15341,7 +14946,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000572833",
@@ -15373,7 +14978,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-28T03:03:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501479",
@@ -15407,7 +15012,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498128",
@@ -15440,7 +15045,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501434",
@@ -15473,7 +15078,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501396",
@@ -15505,7 +15110,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498084",
@@ -15538,7 +15143,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501374",
@@ -15570,7 +15175,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000498209",
@@ -15603,7 +15208,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-20T23:36:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501686",
@@ -15623,9 +15228,9 @@
   "real_cost": 14520000,
   "capacity": 33,
   "registered": 0,
-  "empl_rate3": 22.7,
+  "empl_rate3": 20.2,
   "empl_rate6": 36.4,
-  "empl_source": "이전 2개 회차 평균(수료 21명)",
+  "empl_source": "이전 3개 회차 평균(수료 48명)",
   "satisfaction": 73.6,
   "grade": "",
   "tags": [
@@ -15635,7 +15240,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-29T00:34:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20240000459227",
@@ -15667,7 +15272,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-02T00:11:28+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000578340",
@@ -15700,7 +15305,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501335",
@@ -15723,7 +15328,7 @@
   "empl_rate3": 43.5,
   "empl_rate6": 66.7,
   "empl_source": "이전 2개 회차 평균(수료 23명)",
-  "satisfaction": 81.7,
+  "satisfaction": 81.8,
   "grade": "",
   "tags": [
    "ai",
@@ -15733,7 +15338,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-06T01:20:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501775",
@@ -15766,7 +15371,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-10T03:07:52+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501527",
@@ -15799,7 +15404,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-11T00:59:03+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580400",
@@ -15832,7 +15437,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -15852,8 +15457,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -15865,7 +15470,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -15885,8 +15490,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -15897,7 +15502,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501400",
@@ -15930,7 +15535,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-15T23:31:44+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501364",
@@ -15963,7 +15568,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-21T01:56:48+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000562256",
@@ -15995,7 +15600,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501678",
@@ -16027,7 +15632,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-03T02:44:56+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581136",
@@ -16060,7 +15665,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-25T03:55:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16080,8 +15685,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -16092,7 +15697,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -16112,8 +15717,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 1,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -16125,7 +15730,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000566386",
@@ -16158,7 +15763,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-17T03:22:17+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501400",
@@ -16191,7 +15796,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -16211,8 +15816,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -16224,7 +15829,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16244,8 +15849,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -16256,7 +15861,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000582716",
@@ -16288,7 +15893,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-26T03:21:15+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501719",
@@ -16322,7 +15927,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-14T01:13:57+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501374",
@@ -16354,7 +15959,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581135",
@@ -16386,7 +15991,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-25T03:55:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16406,8 +16011,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -16418,7 +16023,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -16438,8 +16043,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -16451,7 +16056,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000580400",
@@ -16484,7 +16089,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -16504,8 +16109,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -16517,7 +16122,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16537,8 +16142,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -16549,7 +16154,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16569,8 +16174,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -16581,7 +16186,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -16601,8 +16206,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -16614,7 +16219,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -16634,8 +16239,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -16647,7 +16252,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16667,8 +16272,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -16679,7 +16284,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000581210",
@@ -16711,7 +16316,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-10T03:07:52+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16731,8 +16336,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -16743,7 +16348,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -16763,8 +16368,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -16776,7 +16381,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000501374",
@@ -16808,7 +16413,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-18T02:42:10+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -16828,8 +16433,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -16841,7 +16446,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16861,8 +16466,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -16873,7 +16478,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20260000545336",
@@ -16893,8 +16498,8 @@
   "real_cost": 435600,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 42.857,
-  "empl_rate6": 4.762,
+  "empl_rate3": 40.0,
+  "empl_rate6": 4.0,
   "empl_source": null,
   "satisfaction": 62.9,
   "grade": "",
@@ -16906,7 +16511,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16926,8 +16531,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -16938,7 +16543,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16958,8 +16563,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -16970,7 +16575,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -16990,8 +16595,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -17002,7 +16607,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -17022,8 +16627,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -17034,7 +16639,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-08T03:38:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -17054,8 +16659,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -17066,7 +16671,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-09T00:56:42+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -17086,8 +16691,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -17098,7 +16703,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-16T23:13:46+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -17118,8 +16723,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -17130,7 +16735,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-23T23:44:11+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -17150,8 +16755,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -17162,7 +16767,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-10-30T00:33:32+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -17182,8 +16787,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -17194,7 +16799,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-06T01:20:55+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -17214,8 +16819,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -17226,7 +16831,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-13T01:38:19+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -17246,8 +16851,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -17258,7 +16863,7 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-20T01:59:38+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  },
  {
   "course_id": "AIG20250000539881",
@@ -17278,8 +16883,8 @@
   "real_cost": 423500,
   "capacity": 50,
   "registered": 0,
-  "empl_rate3": 11.765,
-  "empl_rate6": 19.118,
+  "empl_rate3": 12.586,
+  "empl_rate6": 17.849,
   "empl_source": null,
   "satisfaction": 86.8,
   "grade": "",
@@ -17290,6 +16895,6 @@
   "status": "모집중",
   "is_sample": 0,
   "first_seen_at": "2026-11-27T03:27:31+00:00",
-  "last_seen_at": "2026-11-28T03:03:11+00:00"
+  "last_seen_at": "2026-11-29T01:50:04+00:00"
  }
 ]
