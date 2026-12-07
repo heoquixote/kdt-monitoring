@@ -23,16 +23,16 @@ from datetime import date, timedelta
 
 import httpx
 
-from . import codes, db
+from . import codes, db, work24
 from .tagging import derive_tags
 
-BASE = "https://www.work24.go.kr/cm/openApi/call/hr/callOpenApiSvcInfo310L01.do"
+LIST_SVC = "callOpenApiSvcInfo310L01"
 PROGRAMS = {"C0104": "K-디지털 트레이닝", "C0105": "K-디지털 기초역량훈련"}
 # 훈련방법(공통코드 319L01 srchType=10). 목록 응답에 방법 필드가 없어 srchTraGbn으로 나눠 조회한다.
 # 2026-10-08 기준 C0104는 전부 M1001, C0105는 전부 M1005였다. 나머지는 혹시 생길 경우 대비(빈 조회 1회씩).
 METHODS = {"M1001": "집체", "M1005": "원격", "M1010": "혼합", "M1015": "비대면실시간"}
 PAGE_SIZE = 100
-HISTORY_URL = "https://www.work24.go.kr/cm/openApi/call/hr/callOpenApiSvcInfo310L03.do"
+HISTORY_SVC = "callOpenApiSvcInfo310L03"
 HISTORY_TTL_DAYS = 30      # 새 회차 취업률이 쌓이는 속도를 고려한 재조회 주기
 MAX_HISTORY_CALLS = 300    # 1회 실행당 일정 API 호출 상한 (일 1,000회 한도 보호)
 SAMPLE_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "sample_courses.json")
@@ -106,8 +106,7 @@ def fetch_program(client: httpx.Client, key: str, program: str, method: str, dum
             "srchTraEndDt": (today + timedelta(days=180)).strftime("%Y%m%d"),
             "sort": "ASC", "sortCol": "2", "crseTracseSe": program, "srchTraGbn": method,
         }
-        r = client.get(BASE, params=params, timeout=30)
-        r.raise_for_status()
+        r = work24.get(client, LIST_SVC, params)
         body = r.json()
         if dump_dir:
             os.makedirs(dump_dir, exist_ok=True)
@@ -150,9 +149,8 @@ def enrich_with_history(con, client: httpx.Client, key: str, courses: list[dict]
             if row and row["fetched_at"] >= fresh_after:
                 cache[cid] = json.loads(row["body"])
             elif calls < MAX_HISTORY_CALLS:
-                r = client.get(HISTORY_URL, params={"authKey": key, "returnType": "JSON", "outType": "2",
-                                                    "srchTrprId": cid}, timeout=30)
-                r.raise_for_status()
+                r = work24.get(client, HISTORY_SVC, {"authKey": key, "returnType": "JSON", "outType": "2",
+                                                     "srchTrprId": cid})
                 calls += 1
                 cache[cid] = r.json().get("scn_list") or []
                 con.execute("INSERT OR REPLACE INTO course_history VALUES (?,?,?)",

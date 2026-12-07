@@ -7,7 +7,9 @@ import json
 import os
 import re
 
-CODE_URL = "https://www.work24.go.kr/cm/openApi/call/hr/callOpenApiSvcInfo319L01.do"
+from . import work24
+
+CODE_SVC = "callOpenApiSvcInfo319L01"
 AREA_PATH = os.path.join(os.path.dirname(__file__), "..", "data", "codes_area.json")
 # 대분류 코드 → 표준 시도 약칭. 12(전남광주)는 코드표 이름이 '주 동구'처럼 잘려 있어 시군구로 나눈다.
 SIDO = {"11": "서울", "26": "부산", "27": "대구", "28": "인천", "29": "광주", "30": "대전", "31": "울산",
@@ -22,9 +24,7 @@ def parse_code_xml(xml: str) -> dict[str, str]:
 
 def fetch_area_codes(client, key: str) -> dict[str, str]:
     """srchType=01(훈련지역 중분류) 1회 호출."""
-    r = client.get(CODE_URL, params={"authKey": key, "returnType": "XML", "outType": "1", "srchType": "01"},
-                   timeout=30)
-    r.raise_for_status()
+    r = work24.get(client, CODE_SVC, {"authKey": key, "returnType": "XML", "outType": "1", "srchType": "01"})
     return parse_code_xml(r.text)
 
 

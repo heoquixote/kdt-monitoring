@@ -46,3 +46,23 @@ def test_load_courses_excludes_stale(tmp_path):
                                 base | {"course_id": "STARTED", "start_date": past}])
         ids = {r["course_id"] for r in db.load_courses(con)}
     assert ids == {"NEW"}
+
+
+def test_work24_falls_back_to_mobile_host_on_connect_failure():
+    import httpx
+    from app import work24
+
+    seen = []
+
+    def handler(req):
+        seen.append(req.url.host)
+        if req.url.host == "www.work24.go.kr":
+            raise httpx.ConnectTimeout("timed out", request=req)
+        return httpx.Response(200, json={"srchList": [], "scn_cnt": "0"})
+
+    work24._ok_host = None
+    with httpx.Client(transport=httpx.MockTransport(handler)) as c:
+        assert work24.get(c, "callOpenApiSvcInfo310L01", {"authKey": "k"}).json()["scn_cnt"] == "0"
+        work24.get(c, "callOpenApiSvcInfo310L03", {"authKey": "k"})
+    assert seen == ["www.work24.go.kr", "m.work24.go.kr", "m.work24.go.kr"]  # 성공 호스트를 기억
+    work24._ok_host = None
